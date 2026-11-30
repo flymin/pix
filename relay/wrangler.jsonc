@@ -11,13 +11,20 @@
       {
         "name": "RELAY_CHANNEL",
         "class_name": "RelayChannel"
+      },
+      {
+        "name": "REGISTRY",
+        "class_name": "Registry"
       }
     ]
   },
   "migrations": [
     {
       "tag": "v1",
-      "new_sqlite_classes": ["RelayChannel"]
+      "new_sqlite_classes": [
+        "RelayChannel",
+        "Registry"
+      ]
     }
   ]
 }
